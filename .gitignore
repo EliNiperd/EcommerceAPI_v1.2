@@ -1,0 +1,14 @@
+
+# Directories development environment to ignore
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# appsettings files to ignore
+appsettings.*.json
+
+# Logs
+logs/
